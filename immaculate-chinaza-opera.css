@@ -1,0 +1,56 @@
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{
+    background: linear-gradient(135deg,#ff6ec4,#7873f5,#4adede);
+    min-height:100vh; overflow:hidden;
+    display:flex;justify-content:center;align-items:center;
+    text-align:center;color:white;
+  }
+  .card{
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(10px);
+    padding:25px 20px;
+    border-radius:25px;
+    width:90%;max-width:450px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+    z-index:10;
+  }
+  .photo{
+    width:180px;height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid white;
+    box-shadow:0 0 20px yellow;
+    animation:bounce 1.2s infinite alternate;
+  }
+  @keyframes bounce{from{transform:scale(1)}to{transform:scale(1.05)}}
+  h1{font-size:36px;margin:12px 0 5px;animation:glow 1.5s infinite alternate}
+  @keyframes glow{from{text-shadow:0 0 10px yellow}to{text-shadow:0 0 25px #ff0,0 0 40px orange}}
+  #name{font-size:30px;color:#ffeb3b;font-weight:bold;margin-bottom:8px}
+  p{margin-bottom:15px;line-height:1.5}
+  button{
+    padding:13px 28px;border:none;border-radius:25px;
+    background:#ff4081;color:white;font-size:18px;font-weight:bold;
+    cursor:pointer;box-shadow:0 5px 15px rgba(0,0,0,0.3);
+  }
+  button:hover{background:#e91e63;transform:scale(1.05)}
+  .balloon{position:absolute;bottom:-100px;font-size:50px;animation:floatUp linear infinite}
+  @keyframes floatUp{to{transform:translateY(-110vh) rotate(20deg)}}
+  .confetti{position:absolute;top:-10px;width:10px;height:15px;animation:fall linear forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+  .lyrics{margin-top:15px;font-size:18px;min-height:25px;color:#fff59d;font-weight:bold}
+  .from{
+    margin-top:18px;
+    border-top:1px solid rgba(255,255,255,0.4);
+    padding-top:12px;
+    font-size:16px;
+  }
+  .from b{
+    font-family:'Segoe Script', cursive;
+    font-size:24px;
+    color:#ffeb3b;
+    display:block;
+    margin-top:2px;
+  }
+  #mySong{
+    display:none ;
+  }
